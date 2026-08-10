@@ -7,3 +7,9 @@ Funcionalidades:
 - visualização de histograma
 - visualização de gráfico de dispersão
 - exploração interativa dos dados
+
+## Aplicativo
+
+O dashboard está disponível online no Render:
+
+https://vehicles-dashboard-1-s0jf.onrender.com
