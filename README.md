@@ -1,15 +1,24 @@
-# vehicles-dashboard
+# Análise de anúncios de veículos
 
-Este projeto é um aplicativo web desenvolvido com Streamlit
-para explorar dados de anúncios de veículos.
+Aplicação interativa para explorar anúncios de veículos e entender como a quilometragem se relaciona com o preço anunciado.
 
-Funcionalidades:
-- visualização de histograma
-- visualização de gráfico de dispersão
-- exploração interativa dos dados
+🔗 **App no ar:** https://vehicles-dashboard-1-s0jf.onrender.com
 
-## Aplicativo
+## Perguntas que este projeto explora
+- Como a quilometragem dos veículos anunciados se distribui?
+- Veículos com maior quilometragem tendem a ser anunciados por menos?
+- Há faixas de quilometragem em que o preço cai mais rápido?
 
-O dashboard está disponível online no Render:
+## Funcionalidades
+- Histograma interativo da quilometragem
+- Gráfico de dispersão preço × quilometragem
+- Visualizações interativas em Plotly
 
-https://vehicles-dashboard-1-s0jf.onrender.com
+## Tecnologias
+Python · Pandas · Plotly · Streamlit · Render
+
+## Como rodar localmente
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
